@@ -172,6 +172,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -276,6 +277,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [0836-rectangle-overlap](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1510-stone-game-iv) |
@@ -432,6 +434,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -450,6 +453,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -654,4 +658,20 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
