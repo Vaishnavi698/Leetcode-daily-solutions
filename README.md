@@ -358,6 +358,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -455,6 +456,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
@@ -488,6 +490,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
