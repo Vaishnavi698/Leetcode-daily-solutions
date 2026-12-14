@@ -34,6 +34,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1882-process-tasks-using-servers](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -165,6 +166,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1254-number-of-closed-islands](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1301-number-of-paths-with-max-score) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -209,6 +211,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1563-stone-game-v](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1563-stone-game-v) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1872-stone-game-viii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
