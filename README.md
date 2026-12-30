@@ -35,6 +35,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -106,6 +107,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -368,6 +370,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | [1844-replace-all-digits-with-characters](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -512,6 +515,7 @@ A daily log of data structures and algorithms (DSA) problem-solving tracking con
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Vaishnavi698/Leetcode-daily-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
